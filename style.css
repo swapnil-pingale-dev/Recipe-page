@@ -45,6 +45,8 @@ main {
 .omelette-recipe-img {
   border-radius: 1rem;
   width: 100%;
+  aspect-ratio: 1312 / 600;
+  object-fit: cover;
 }
 
 main h1 {
